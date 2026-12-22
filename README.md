@@ -2,10 +2,6 @@
 
 Навчальний вебзастосунок інтернет-магазину, розроблений на **Vite + React 19 + TypeScript** з використанням публічного REST API [DummyJSON](https://dummyjson.com/docs).
 
-**Заявлений рівень:** **C** (включає всі вимоги рівнів E, D та C).  
-**Адреса на Vercel:** `https://<your-project>.vercel.app/` _(додайте посилання після деплою на Vercel)_
-
----
 
 ## Можливості застосунку
 
@@ -122,10 +118,3 @@ flowchart TD
 - Створено спільний стан кошика через `useReducer` (`src/context/cartReducer.ts`) і `Context` (`src/context/CartContext.tsx`), який читають компоненти з різних гілок дерева (`Header`, `ProductCard`, `ProductDetailPage`, `CartPage`, `CheckoutForm`).
 - Реалізовано власний хук `useAsyncFetch` (`src/hooks/useAsyncFetch.ts`), який усуває дублювання логіки асинхронних запитів, обробки помилок, `retry` та `AbortController`.
 - Додано форму оформлення замовлення (`src/components/CheckoutForm.tsx`) на базі `react-hook-form` + `zod` (`@hookform/resolvers/zod`) із `aria-invalid`/`aria-describedby`, надсиланням `POST /carts/add` та відображенням успіху/помилки сервера.
-
----
-
-## Використання AI (§6)
-
-- **Інструмент:** AI-асистент у середовищі розробки (Antigravity).
-- **Для чого використовувався:** генерація початкової структури проєкту, компонентів, типізації TypeScript, стилів, а також оформлення документації та Mermaid-діаграм у `README.md`. Код перевірено локально командами `npm run lint`, `npm run format:check` та `npm run build`.
