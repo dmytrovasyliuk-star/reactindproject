@@ -118,3 +118,6 @@ flowchart TD
 - Створено спільний стан кошика через `useReducer` (`src/context/cartReducer.ts`) і `Context` (`src/context/CartContext.tsx`), який читають компоненти з різних гілок дерева (`Header`, `ProductCard`, `ProductDetailPage`, `CartPage`, `CheckoutForm`).
 - Реалізовано власний хук `useAsyncFetch` (`src/hooks/useAsyncFetch.ts`), який усуває дублювання логіки асинхронних запитів, обробки помилок, `retry` та `AbortController`.
 - Додано форму оформлення замовлення (`src/components/CheckoutForm.tsx`) на базі `react-hook-form` + `zod` (`@hookform/resolvers/zod`) із `aria-invalid`/`aria-describedby`, надсиланням `POST /carts/add` та відображенням успіху/помилки сервера.
+
+## Використання AI
+В проекті використано AI для формування початкової структури проєкту, виправлення помилок, налаштування параметрів зовнішнього вигляду сторінки (підбір оптимальних кольорів) та налаштування зв`язків між сторінками.
